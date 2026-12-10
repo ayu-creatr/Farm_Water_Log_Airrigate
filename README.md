@@ -387,7 +387,3 @@ These are deliberate next steps rather than dependencies for the current assignm
 ---
 
 Prepared by **Ayush Goyal** for the Airrigate / Cloudnebula Enterprises Full Stack Engineer Intern assignment. AI-assisted development was used, as permitted by the brief; the implementation and test results are documented for review.
-#   F a r m _ W a t e r _ L o g _ A i r r i g a t e  
- #   F a r m _ W a t e r _ L o g _ A i r r i g a t e  
- #   F a r m _ W a t e r _ L o g _ A i r r i g a t e  
- 
